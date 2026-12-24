@@ -38,7 +38,7 @@ jobs:
         with:
           packages: 'tools platform-tools build-tools;30.0.3 platforms;android-30'
 
-      - uses: nttld/setup-ndk@v1.1.2
+      - uses: nttld/setup-ndk@v1
         with:
           ndk-version: r15c
 
